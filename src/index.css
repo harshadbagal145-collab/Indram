@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-maroon-950: #3D0606;
+  --color-maroon-900: #5C0A0A;
+  --color-maroon-800: #7A1414;
+  --color-cream-50: #FDFBF7;
+  --color-cream-100: #FAF4E8;
+  --color-cream-200: #F2E5CF;
+  --color-gold-400: #DFBE6F;
+  --color-gold-500: #C89B3C;
+  --color-gold-600: #A57C24;
+  --color-copper-500: #B87333;
+  --color-espresso-900: #2B1810;
+  --color-espresso-700: #6B3E26;
+}
+
+@layer base {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF4E8;
+    color: #2B1810;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+/* Hide scrollbars cleanly for mobile horizontal snap strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom subtle gold scrollbar on desktop */
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FAF4E8;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C89B3C;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7A1414;
+  }
+}
