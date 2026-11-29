@@ -15,15 +15,16 @@ export interface CookieSKU {
 }
 
 export const BRAND_CONTACT = {
-  brandName: 'INDRAM',
-  founders: 'Aman & Inder',
-  city: 'Kota, Rajasthan',
-  whatsappPrimary: '917627009304',
-  whatsappSecondary: '918005914648',
-  displayPhonePrimary: '+91 76270 09304',
-  displayPhoneSecondary: '+91 80059 14648',
-  igBrand: 'https://www.instagram.com/indram_official/',
-  igFounders: 'https://www.instagram.com/founding__bros/',
+  brandName: 'CRUMB & CO.',
+  founders: 'Aarav & Kabir',
+  city: 'Jaipur, Rajasthan',
+  whatsappPrimary: '919876543210',
+  whatsappSecondary: '919876543211',
+  displayPhonePrimary: '+91 98765 43210',
+  displayPhoneSecondary: '+91 98765 43211',
+  email: 'hello@crumbandco.mock',
+  igBrand: 'https://instagram.com/crumbandco_mock',
+  igFounders: 'https://instagram.com/crumb_founders',
 };
 
 export const TRUST_PILLS = [
@@ -119,10 +120,10 @@ export const COOKIE_SKUS: CookieSKU[] = [
 
 export const DISPATCH_MILESTONES = [
   {
-    city: 'Kota, RJ',
+    city: 'Jaipur, RJ',
     metric: 'HQ Kitchen',
     title: 'Small-Batch Craft at Scale',
-    detail: 'Every cookie tray is baked, cooled, quality-checked, and jar-packed by our Kota team with zero palm oil.',
+    detail: 'Every cookie tray is baked, cooled, quality-checked, and jar-packed by our artisan kitchen team with zero palm oil.',
   },
   {
     city: 'Indore, MP',
@@ -187,27 +188,27 @@ export const BTS_REELS = [
     subtitle: 'Bulk wholesale baking & carton packing',
     tag: 'B2B Dispatch',
     viewsMetric: '92 kg Batch',
-    url: 'https://www.instagram.com/founding__bros/reel/DgKpjcvsX_w/',
+    url: 'https://instagram.com',
   },
   {
     title: '450 Jars → Indore',
     subtitle: 'Labeling every bronze-lidded jar by hand',
     tag: 'White Label',
     viewsMetric: '450 Jars',
-    url: 'https://www.instagram.com/founding__bros/reel/DfM6fR4Ildi/',
+    url: 'https://instagram.com',
   },
   {
     title: '105 kg → Visakhapatnam',
     subtitle: 'Wall-to-wall filled jars ready to ship',
     tag: 'Pinned Hit',
     viewsMetric: '336+ Likes',
-    url: 'https://www.instagram.com/founding__bros/reel/Deb4aUzo5pu/',
+    url: 'https://instagram.com',
   },
   {
     title: 'Fresh Piping & Oven Trays',
-    subtitle: 'Behind the scenes in our Kota bakery',
+    subtitle: 'Behind the scenes in our artisan bakery',
     tag: 'Founder BTS',
     viewsMetric: 'Daily Bake',
-    url: 'https://www.instagram.com/founding__bros/reel/DgIC6ZxoidZ/',
+    url: 'https://instagram.com',
   },
 ];

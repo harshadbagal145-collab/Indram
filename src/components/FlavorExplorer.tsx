@@ -9,7 +9,7 @@ export const FlavorExplorer: React.FC = () => {
   const active = COOKIE_SKUS.find((c) => c.id === selectedId) || COOKIE_SKUS[0];
 
   const orderUrl = `https://wa.me/${BRAND_CONTACT.whatsappPrimary}?text=${encodeURIComponent(
-    `Hi INDRAM! I want to enquire about ${active.name} (${active.weight}). Please share pricing and availability.`
+    `Hi ${BRAND_CONTACT.brandName}! I want to enquire about ${active.name} (${active.weight}). Please share pricing and availability.`
   )}`;
 
   return (
@@ -30,7 +30,7 @@ export const FlavorExplorer: React.FC = () => {
             Pick Your Chai-Time Crunch
           </h2>
           <p className="mt-2.5 sm:mt-3 text-[#6B3E26] text-sm sm:text-base">
-            Every INDRAM cookie variety is crafted without palm oil, trans fat, or artificial colours—packed in clear copper-lidded jars for retail & bulk supply.
+            Every signature cookie variety is crafted without palm oil, trans fat, or artificial colours—packed in clear copper-lidded jars for retail & bulk supply.
           </p>
         </motion.div>
 
@@ -201,7 +201,7 @@ export const FlavorExplorer: React.FC = () => {
             <div className="relative overflow-hidden aspect-[4/3]">
               <img
                 src="/images/cookies-assortment.jpg"
-                alt="INDRAM 5 signature cookie varieties on marble"
+                alt="Signature cookie varieties on marble"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"

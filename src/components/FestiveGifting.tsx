@@ -32,7 +32,7 @@ export const FestiveGifting: React.FC = () => {
   const current = GIFT_OCCASIONS.find((g) => g.id === occasionId) || GIFT_OCCASIONS[0];
 
   const hamperUrl = `https://wa.me/${BRAND_CONTACT.whatsappPrimary}?text=${encodeURIComponent(
-    `Hi INDRAM! I'm interested in ${current.label} (${current.title}). Please share bulk/retail hamper pricing.`
+    `Hi ${BRAND_CONTACT.brandName}! I'm interested in ${current.label} (${current.title}). Please share bulk/retail hamper pricing.`
   )}`;
 
   return (
@@ -51,7 +51,7 @@ export const FestiveGifting: React.FC = () => {
               <div className="overflow-hidden rounded-2xl aspect-[4/5]">
                 <img
                   src="/images/festive-hamper.jpg"
-                  alt="INDRAM Crimson and Gold Mughal Arch 2-Jar Cookie Gift Hamper"
+                  alt="Crimson and Gold Mughal Arch 2-Jar Cookie Gift Hamper"
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"

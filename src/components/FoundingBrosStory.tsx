@@ -6,7 +6,7 @@ import { IndramCrest } from './BrandMotifs';
 
 export const FoundingBrosStory: React.FC = () => {
   const directWa = `https://wa.me/${BRAND_CONTACT.whatsappPrimary}?text=${encodeURIComponent(
-    'Hi Aman & Inder! I visited the INDRAM website and want to discuss an order.'
+    `Hi! I visited the ${BRAND_CONTACT.brandName} website and want to discuss an order.`
   )}`;
 
   return (
@@ -22,13 +22,13 @@ export const FoundingBrosStory: React.FC = () => {
             className="text-center max-w-3xl mx-auto"
           >
             <span className="text-[11px] sm:text-xs font-bold tracking-[0.22em] sm:tracking-[0.24em] uppercase text-[#7A1414]">
-              Founding Bros • Aman & Inder
+              Founding Story • {BRAND_CONTACT.founders}
             </span>
             <h2 className="mt-2 font-serif text-3xl sm:text-5xl font-bold text-[#3D0606]">
-              From Kota Kitchens to Pan-India Brands
+              From Artisan Kitchens to Pan-India Brands
             </h2>
             <p className="mt-2.5 sm:mt-3 text-sm sm:text-base text-[#6B3E26]">
-              Real founders, real production floors, real dispatches. Track how INDRAM supplies growing retail & white-label partners across India.
+              Real craft, small batches, real dispatches. Track how {BRAND_CONTACT.brandName} supplies growing retail & white-label partners across India.
             </p>
           </motion.div>
 
@@ -77,7 +77,7 @@ export const FoundingBrosStory: React.FC = () => {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] sm:tracking-[0.22em] uppercase text-[#7A1414]">
-                Live From @founding__bros
+                Live From Our Bakery Floor
               </span>
               <h2 className="mt-1.5 font-serif text-3xl sm:text-4xl font-bold text-[#3D0606]">
                 Behind Every Jar & Carton
@@ -91,7 +91,7 @@ export const FoundingBrosStory: React.FC = () => {
                 className="inline-flex items-center gap-2 rounded-full border border-[#5C0A0A]/30 bg-[#FDFBF7] px-4 py-2 min-h-[40px] text-xs font-semibold text-[#5C0A0A] hover:bg-[#5C0A0A] hover:text-[#FAF4E8] transition-colors"
               >
                 <Instagram className="w-3.5 h-3.5" />
-                @founding__bros
+                @crumb_founders
               </a>
               <a
                 href={BRAND_CONTACT.igBrand}
@@ -100,7 +100,7 @@ export const FoundingBrosStory: React.FC = () => {
                 className="inline-flex items-center gap-2 rounded-full border border-[#5C0A0A]/30 bg-[#FDFBF7] px-4 py-2 min-h-[40px] text-xs font-semibold text-[#5C0A0A] hover:bg-[#5C0A0A] hover:text-[#FAF4E8] transition-colors"
               >
                 <Instagram className="w-3.5 h-3.5" />
-                @indram_official
+                @crumbandco_mock
               </a>
             </div>
           </div>
@@ -153,13 +153,13 @@ export const FoundingBrosStory: React.FC = () => {
           <div className="rounded-3xl bg-gradient-to-r from-[#5C0A0A] to-[#7A1414] border border-[#DFBE6F]/35 p-6 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8 shadow-2xl">
             <div>
               <p className="text-[11px] sm:text-xs font-bold tracking-[0.2em] sm:tracking-[0.22em] uppercase text-[#DFBE6F]">
-                Goodness in Every Bite • Kota, Rajasthan
+                Goodness in Every Bite • {BRAND_CONTACT.city}
               </p>
               <h2 className="mt-2 font-serif text-2xl sm:text-4xl font-bold leading-tight">
                 Ready to Order Retail Jars or Launch Your Cookie Brand?
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#FAF4E8]/80 max-w-xl leading-relaxed">
-                Speak directly with founders Aman & Inder for wholesale pricing, sample tasting jars, or festive corporate gifting.
+                Speak directly with our team for wholesale pricing, sample tasting jars, or festive corporate gifting.
               </p>
             </div>
             <div className="w-full lg:w-auto flex flex-col sm:flex-row gap-3 shrink-0">
@@ -179,7 +179,7 @@ export const FoundingBrosStory: React.FC = () => {
             <div className="flex items-center gap-2.5 sm:gap-3">
               <IndramCrest className="w-8 h-6" />
               <span className="font-serif text-lg tracking-[0.2em] text-[#DFBE6F] font-semibold">
-                INDRAM
+                {BRAND_CONTACT.brandName}
               </span>
               <span>• Founders: {BRAND_CONTACT.founders}</span>
             </div>

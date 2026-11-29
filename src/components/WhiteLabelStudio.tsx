@@ -15,7 +15,7 @@ export const WhiteLabelStudio: React.FC = () => {
   const estimatedKg = Math.round(jarCount * 0.2);
 
   const quoteUrl = `https://wa.me/${BRAND_CONTACT.whatsappPrimary}?text=${encodeURIComponent(
-    `Hi Aman & Inder! I'd like a White-Label Cookie Quote:\n• Brand Name: ${customBrand || 'My Brand'}\n• Cookie Variety: ${selectedCookie}\n• Label Style: ${theme.name}\n• Quantity: ${jarCount} Jars (~${estimatedKg} kg)`
+    `Hi! I'd like a White-Label Cookie Quote:\n• Brand Name: ${customBrand || 'My Brand'}\n• Cookie Variety: ${selectedCookie}\n• Label Style: ${theme.name}\n• Quantity: ${jarCount} Jars (~${estimatedKg} kg)`
   )}`;
 
   return (

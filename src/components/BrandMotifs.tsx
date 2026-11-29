@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * Symmetrical fine-line peacock/lotus filigree crest matching INDRAM's brand avatar & labels.
+ * Symmetrical fine-line peacock/lotus filigree crest matching brand avatar & labels.
  */
 export const IndramCrest: React.FC<{ className?: string; strokeColor?: string }> = ({
   className = 'w-10 h-10',

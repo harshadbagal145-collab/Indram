@@ -23,7 +23,7 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const waQuoteUrl = `https://wa.me/${BRAND_CONTACT.whatsappPrimary}?text=${encodeURIComponent(
-    'Hi Aman & Inder! I saw the INDRAM website and would like to enquire about cookies / white-label bulk orders.'
+    `Hi! I saw the ${BRAND_CONTACT.brandName} website and would like to enquire about cookies / white-label bulk orders.`
   )}`;
 
   return (
@@ -40,10 +40,10 @@ export const Navbar: React.FC = () => {
           <IndramCrest className="w-8 h-7 sm:w-10 sm:h-8 transition-transform duration-300 group-hover:scale-105" />
           <div className="leading-none">
             <span className="font-serif text-xl sm:text-2xl font-bold tracking-[0.16em] sm:tracking-[0.18em] text-[#5C0A0A] block">
-              INDRAM
+              {BRAND_CONTACT.brandName}
             </span>
             <span className="text-[8px] sm:text-[9px] tracking-[0.2em] uppercase text-[#6B3E26] font-medium">
-              By Founding Bros
+              Artisan Bakery
             </span>
           </div>
         </a>
@@ -134,7 +134,7 @@ export const Navbar: React.FC = () => {
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-[#5C0A0A]/40 bg-[#FDFBF7] text-[#5C0A0A] px-4 py-3 text-xs font-semibold tracking-wider uppercase min-h-[44px]"
                 >
                   <Phone className="w-3.5 h-3.5" />
-                  Call Founders
+                  Call Us
                 </a>
               </div>
             </div>

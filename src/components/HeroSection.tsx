@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles, ShieldCheck, PackageCheck } from 'lucide-react';
 import { MughalArchOutline } from './BrandMotifs';
-import { TRUST_PILLS } from '../data/indramData';
+import { TRUST_PILLS, BRAND_CONTACT } from '../data/indramData';
 
 export const HeroSection: React.FC = () => {
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
@@ -38,7 +38,7 @@ export const HeroSection: React.FC = () => {
               className="inline-flex items-center gap-2 rounded-full border border-[#C89B3C]/50 bg-[#FDFBF7] px-3.5 py-1.5 text-[10px] sm:text-xs font-semibold tracking-[0.14em] sm:tracking-[0.16em] uppercase text-[#7A1414] shadow-xs max-w-full"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#C89B3C] shrink-0" />
-              <span className="truncate">Kota • Retail, Gifting & White-Label</span>
+              <span className="truncate">{BRAND_CONTACT.city} • Retail, Gifting & White-Label</span>
             </motion.div>
 
             <div className="mt-5 sm:mt-6 overflow-hidden">
@@ -62,7 +62,7 @@ export const HeroSection: React.FC = () => {
               className="mt-4 sm:mt-5 text-[15px] sm:text-lg text-[#6B3E26] max-w-xl leading-relaxed"
             >
               From <strong className="text-[#2B1810]">200 g Hyderabadi Osmania & Desi Ghee Atta</strong> retail jars to{' '}
-              <strong className="text-[#2B1810]">450+ jar pan-India white-label dispatches</strong>—INDRAM delivers clean-label crunch with zero palm oil and zero trans fat.
+              <strong className="text-[#2B1810]">450+ jar pan-India white-label dispatches</strong>—{BRAND_CONTACT.brandName} delivers clean-label crunch with zero palm oil and zero trans fat.
             </motion.p>
 
             {/* Dual Journey CTAs */}
@@ -137,7 +137,7 @@ export const HeroSection: React.FC = () => {
               <div className="overflow-hidden rounded-t-[150px] sm:rounded-t-[190px] rounded-b-2xl aspect-[4/4.5] bg-[#F2E5CF]">
                 <img
                   src="/images/hero-osmania.jpg"
-                  alt="INDRAM Osmania Cookies in copper-lid 200g jar with brass chai cup"
+                  alt="Osmania Cookies in copper-lid 200g jar with brass chai cup"
                   loading="eager"
                   decoding="async"
                   className="w-full h-full object-cover scale-[1.03] hover:scale-105 transition-transform duration-700"

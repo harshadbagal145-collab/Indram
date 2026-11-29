@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { BRAND_CONTACT } from '../data/indramData';
 
 export const Preloader: React.FC = () => {
   const [visible, setVisible] = useState(true);
@@ -63,7 +64,7 @@ export const Preloader: React.FC = () => {
             className="text-center"
           >
             <p className="font-serif text-4xl tracking-[0.28em] text-[#DFBE6F] font-semibold">
-              INDRAM
+              {BRAND_CONTACT.brandName}
             </p>
             <p className="mt-1.5 text-[11px] tracking-[0.3em] uppercase text-[#FAF4E8]/70">
               Thoughtfully Crafted • Beautifully Packed

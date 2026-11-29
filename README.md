@@ -1,6 +1,6 @@
-# INDRAM — Thoughtfully Crafted Cookies, Gifting & White-Label Supply
+# CRUMB & CO. — Thoughtfully Crafted Cookies, Gifting & White-Label Supply
 
-Modern, high-performance website for **INDRAM**, showcasing artisan bakery cookies, festive corporate gifting, and bespoke white-label solutions.
+Modern, high-performance website for **CRUMB & CO.**, showcasing artisan bakery cookies, festive corporate gifting, and bespoke white-label solutions.
 
 ## 🚀 Tech Stack
 
